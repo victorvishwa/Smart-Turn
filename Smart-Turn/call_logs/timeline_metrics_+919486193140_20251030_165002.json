@@ -1,0 +1,50 @@
+{
+  "call_info": {
+    "phone_number": "+919486193140",
+    "flow_id": "a3e3218f-d657-4761-8644-078e718fb709",
+    "start_time": 1761823183.1816149,
+    "end_time": 1761823202.0422976,
+    "duration": 18.86068320274353
+  },
+  "logs": [
+    "[+919486193140] [0.4262s] STT PROCESSING STARTED - First audio input received",
+    "[+919486193140] [1.5308s] LLM CONTEXT PROCESSING STARTED - Context Messages: 2",
+    "[+919486193140] [1.5363s] LLM RESPONSE GENERATION STARTED - TTFB: 0.0055s",
+    "[+919486193140] [4.3103s] LLM RESPONSE GENERATION COMPLETED - TTFB: 0.0055s - Total Processing Time: 2.7795s - Context Processing Time: 2.7795s"
+  ],
+  "metrics": [
+    {
+      "service": "LLM",
+      "type": "TTFB",
+      "time": 0.005502223968505859,
+      "timestamp": 1761823184.7179425
+    },
+    {
+      "service": "LLM",
+      "type": "PROCESSING_TIME",
+      "time": 2.7794554233551025,
+      "timestamp": 1761823187.4918923
+    }
+  ],
+  "turn_lags": [],
+  "summary": {
+    "total_turns": 0,
+    "avg_turn_lag": 0.0,
+    "service_metrics": {
+      "LLM": {
+        "TTFB": [
+          0.005502223968505859
+        ],
+        "PROCESSING_TIME": [
+          2.7794554233551025
+        ],
+        "TTFB_avg": 0.005502223968505859,
+        "TTFB_count": 1,
+        "TTFB_total": 0.005502223968505859,
+        "PROCESSING_TIME_avg": 2.7794554233551025,
+        "PROCESSING_TIME_count": 1,
+        "PROCESSING_TIME_total": 2.7794554233551025
+      }
+    }
+  }
+}

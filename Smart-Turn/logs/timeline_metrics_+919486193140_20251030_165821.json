@@ -1,0 +1,210 @@
+{
+  "call_info": {
+    "phone_number": "+919486193140",
+    "flow_id": "b3acd20f-eb35-4962-a7ab-24bb9cbe5d0d",
+    "start_time": 1761823671.0565057,
+    "end_time": 1761823701.067342,
+    "duration": 30.010837078094482
+  },
+  "logs": [
+    "[+919486193140] [0.0089s] STT PROCESSING STARTED - First audio input received",
+    "[+919486193140] [1.2514s] LLM TO TTS - Response text sent to TTS",
+    "[+919486193140] [1.2532s] TTS AUDIO GENERATION STARTED",
+    "[+919486193140] [1.8166s] FIRST TTS AUDIO FRAME GENERATED - TTFB: 0.5634s - Time since LLM to TTS: 0.5652s",
+    "[+919486193140] [5.4286s] FIRST TRANSCRIPTION RECEIVED - STT processing started - TTFB: 5.4197s",
+    "[+919486193140] [5.4286s] STT TRANSCRIPTION COMPLETE - Text: 'This call will be recorded.' - TTFB: 5.4197s - Total Processing Time: 5.4198s - STT Time: 0.0000s",
+    "[+919486193140] [5.4356s] STT PROCESSING STARTED - First audio input received",
+    "[+919486193140] [7.3745s] LLM CONTEXT PROCESSING STARTED - Context Messages: 1",
+    "[+919486193140] [7.8241s] LLM RESPONSE GENERATION STARTED - TTFB: 0.4496s",
+    "[+919486193140] [9.1970s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.7684s",
+    "[+919486193140] [9.2307s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8021s",
+    "[+919486193140] [9.2308s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8022s",
+    "[+919486193140] [9.2681s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8395s",
+    "[+919486193140] [9.2681s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8396s",
+    "[+919486193140] [9.3053s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8768s",
+    "[+919486193140] [9.3054s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8768s",
+    "[+919486193140] [9.3075s] TTS AUDIO GENERATION STARTED",
+    "[+919486193140] [9.3542s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.9256s",
+    "[+919486193140] [9.3542s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.9256s",
+    "[+919486193140] [9.3671s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.9385s",
+    "[+919486193140] [9.3671s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.9385s",
+    "[+919486193140] [9.5233s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.0947s",
+    "[+919486193140] [9.5233s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.0947s",
+    "[+919486193140] [9.5390s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.1104s",
+    "[+919486193140] [9.5415s] LLM RESPONSE GENERATION COMPLETED - TTFB: 0.4496s - Total Processing Time: 2.1669s - Context Processing Time: 2.1669s",
+    "[+919486193140] [9.7543s] FIRST TTS AUDIO FRAME GENERATED - TTFB: 0.4468s - Time since LLM to TTS: 0.2153s",
+    "[+919486193140] [11.4440s] TRANSCRIPTION UPDATED - STT processing continued - Latest input received",
+    "[+919486193140] [11.4440s] STT TRANSCRIPTION COMPLETE - Text: 'Hello.' - TTFB: 0.0000s - Total Processing Time: 6.0084s - STT Time: 0.0000s",
+    "[+919486193140] [11.4543s] STT PROCESSING STARTED - First audio input received",
+    "[+919486193140] [11.9418s] TTS AUDIO GENERATION STOPPED - TTFB: 0.4468s - Total Processing Time: 2.6343s",
+    "[+919486193140] [18.1040s] TRANSCRIPTION UPDATED - STT processing continued - Latest input received",
+    "[+919486193140] [18.1040s] STT TRANSCRIPTION COMPLETE - Text: 'आपका नाम क्या है?' - TTFB: 0.0000s - Total Processing Time: 6.6498s - STT Time: 0.0000s",
+    "[+919486193140] [18.1344s] STT PROCESSING STARTED - First audio input received",
+    "[+919486193140] [20.9138s] LLM CONTEXT PROCESSING STARTED - Context Messages: 3",
+    "[+919486193140] [20.9197s] LLM RESPONSE GENERATION STARTED - TTFB: 0.0059s",
+    "[+919486193140] [21.7291s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.6251s",
+    "[+919486193140] [21.7292s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.6251s",
+    "[+919486193140] [21.8072s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.7032s",
+    "[+919486193140] [21.8073s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.7032s",
+    "[+919486193140] [21.8661s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.7620s",
+    "[+919486193140] [21.8661s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.7621s",
+    "[+919486193140] [21.9325s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8284s",
+    "[+919486193140] [21.9325s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8285s",
+    "[+919486193140] [21.9342s] TTS AUDIO GENERATION STARTED",
+    "[+919486193140] [22.0024s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8983s",
+    "[+919486193140] [22.0024s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.8983s",
+    "[+919486193140] [22.0727s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.9686s",
+    "[+919486193140] [22.0728s] LLM TO TTS - Response text sent to TTS - Total processing time: 3.9687s",
+    "[+919486193140] [22.1399s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.0359s",
+    "[+919486193140] [22.1400s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.0359s",
+    "[+919486193140] [22.2391s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.1351s",
+    "[+919486193140] [22.2392s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.1351s",
+    "[+919486193140] [22.2957s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.1917s",
+    "[+919486193140] [22.2958s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.1917s",
+    "[+919486193140] [22.3393s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.2352s",
+    "[+919486193140] [22.3393s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.2352s",
+    "[+919486193140] [22.4107s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.3067s",
+    "[+919486193140] [22.4108s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.3067s",
+    "[+919486193140] [22.4282s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.3241s",
+    "[+919486193140] [22.4282s] LLM TO TTS - Response text sent to TTS - Total processing time: 4.3242s",
+    "[+919486193140] [22.4378s] LLM RESPONSE GENERATION COMPLETED - TTFB: 0.0059s - Total Processing Time: 1.5240s - Context Processing Time: 1.5240s",
+    "[+919486193140] [22.6616s] FIRST TTS AUDIO FRAME GENERATED - TTFB: 0.7274s - Time since LLM to TTS: 0.2333s",
+    "[+919486193140] [24.8431s] TTS AUDIO GENERATION STOPPED - TTFB: 0.7274s - Total Processing Time: 2.9089s"
+  ],
+  "metrics": [
+    {
+      "service": "TTS",
+      "type": "TTFB",
+      "time": 0.5633544921875,
+      "timestamp": 1761823672.8730779
+    },
+    {
+      "service": "STT",
+      "type": "TTFB",
+      "time": 5.419723987579346,
+      "timestamp": 1761823676.4851215
+    },
+    {
+      "service": "STT",
+      "type": "PROCESSING_TIME",
+      "time": 5.419752359390259,
+      "timestamp": 1761823676.485144
+    },
+    {
+      "service": "LLM",
+      "type": "TTFB",
+      "time": 0.44962406158447266,
+      "timestamp": 1761823678.8806658
+    },
+    {
+      "service": "LLM",
+      "type": "PROCESSING_TIME",
+      "time": 2.166935920715332,
+      "timestamp": 1761823680.5979736
+    },
+    {
+      "service": "TTS",
+      "type": "TTFB",
+      "time": 0.44678282737731934,
+      "timestamp": 1761823680.81084
+    },
+    {
+      "service": "STT",
+      "type": "PROCESSING_TIME",
+      "time": 6.00841498374939,
+      "timestamp": 1761823682.5005727
+    },
+    {
+      "service": "TTS",
+      "type": "PROCESSING_TIME",
+      "time": 2.6342849731445312,
+      "timestamp": 1761823682.9983346
+    },
+    {
+      "service": "STT",
+      "type": "PROCESSING_TIME",
+      "time": 6.649802923202515,
+      "timestamp": 1761823689.1605902
+    },
+    {
+      "service": "LLM",
+      "type": "TTFB",
+      "time": 0.0059185028076171875,
+      "timestamp": 1761823691.9762657
+    },
+    {
+      "service": "LLM",
+      "type": "PROCESSING_TIME",
+      "time": 1.5240139961242676,
+      "timestamp": 1761823693.4943545
+    },
+    {
+      "service": "TTS",
+      "type": "TTFB",
+      "time": 0.7273538112640381,
+      "timestamp": 1761823693.7180724
+    },
+    {
+      "service": "TTS",
+      "type": "PROCESSING_TIME",
+      "time": 2.908876657485962,
+      "timestamp": 1761823695.899595
+    }
+  ],
+  "turn_lags": [],
+  "summary": {
+    "total_turns": 0,
+    "avg_turn_lag": 0.0,
+    "service_metrics": {
+      "TTS": {
+        "TTFB": [
+          0.5633544921875,
+          0.44678282737731934,
+          0.7273538112640381
+        ],
+        "PROCESSING_TIME": [
+          2.6342849731445312,
+          2.908876657485962
+        ],
+        "TTFB_avg": 0.5791637102762858,
+        "TTFB_count": 3,
+        "TTFB_total": 1.7374911308288574,
+        "PROCESSING_TIME_avg": 2.7715808153152466,
+        "PROCESSING_TIME_count": 2,
+        "PROCESSING_TIME_total": 5.543161630630493
+      },
+      "STT": {
+        "TTFB": [
+          5.419723987579346
+        ],
+        "PROCESSING_TIME": [
+          5.419752359390259,
+          6.00841498374939,
+          6.649802923202515
+        ],
+        "TTFB_avg": 5.419723987579346,
+        "TTFB_count": 1,
+        "TTFB_total": 5.419723987579346,
+        "PROCESSING_TIME_avg": 6.025990088780721,
+        "PROCESSING_TIME_count": 3,
+        "PROCESSING_TIME_total": 18.077970266342163
+      },
+      "LLM": {
+        "TTFB": [
+          0.44962406158447266,
+          0.0059185028076171875
+        ],
+        "PROCESSING_TIME": [
+          2.166935920715332,
+          1.5240139961242676
+        ],
+        "TTFB_avg": 0.22777128219604492,
+        "TTFB_count": 2,
+        "TTFB_total": 0.45554256439208984,
+        "PROCESSING_TIME_avg": 1.8454749584197998,
+        "PROCESSING_TIME_count": 2,
+        "PROCESSING_TIME_total": 3.6909499168395996
+      }
+    }
+  }
+}
