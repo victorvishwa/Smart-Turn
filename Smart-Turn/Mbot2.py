@@ -255,7 +255,7 @@ def main():
         allow_methods=["*"],
         allow_headers=["*"],
     )
-
+    jn
     @app.websocket("/ws")
     async def ws(websocket: WebSocket):
         try:
